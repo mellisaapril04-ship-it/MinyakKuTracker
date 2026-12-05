@@ -1,0 +1,8 @@
+{
+  "name": "MinyakKu Tracker",
+  "description": "Platform ekonomi sirkular untuk setoran minyak jelantah yang transparan, amanah, dan berdampak, lengkap dengan Portal Internal Staf.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@theme {
+  --color-mk-outer: #DFE8E1;
+  --color-mk-cream: #F8F5EC;
+  --color-mk-paper: #FFFDF7;
+  --color-mk-sage: #E4ECE5;
+  --color-mk-sage2: #E9EFE8;
+  --color-mk-line: #DDE6DF;
+  --color-mk-moss: #4E6E5D;
+  --color-mk-forest: #173F32;
+  --color-mk-deep: #17342B;
+  --color-mk-ink: #103128;
+  --color-mk-muted: #6E7E76;
+  --color-mk-gold: #E7B84B;
+  --color-mk-goldsoft: #F1E6C8;
+  --color-mk-golddark: #9D7925;
+  --color-mk-danger: #B4442F;
+
+  --font-display: "DM Serif Display", Georgia, serif;
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-mk-deep);
+    background-color: var(--color-mk-outer);
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.mk-card {
+  border-radius: 1rem;
+  border: 1px solid var(--color-mk-line);
+  background-color: var(--color-mk-paper);
+}
+
+.mk-input {
+  width: 100%;
+  border-radius: 0.75rem;
+  border: 1px solid var(--color-mk-line);
+  background-color: var(--color-mk-paper);
+  padding: 0.75rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-mk-deep);
+  outline: none;
+  transition: border-color 180ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.mk-input::placeholder {
+  font-weight: 500;
+  color: rgb(110 126 118 / 0.7);
+}
+
+.mk-input:focus {
+  border-color: var(--color-mk-forest);
+  box-shadow: 0 0 0 3px rgb(23 63 50 / 0.1);
+}
+
+.mk-label {
+  display: block;
+  margin-bottom: 0.375rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--color-mk-deep);
+}
+
+.mk-eyebrow {
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--color-mk-moss);
+}
+
+.mk-scroll::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
+
+.mk-scroll {
+  scrollbar-width: none;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
